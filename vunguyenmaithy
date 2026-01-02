@@ -1,0 +1,29 @@
+<div class="info-item"><strong>Nơi ở:</strong> TP. Hồ Chí Minh</div>
+        <div class="info-item"><strong>Nghề nghiệp:</strong> Học sinh</div>
+        <div class="info-item"><strong>Tính cách:</strong> Hướng nội, thân thiện</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>❤️ Sở thích</h2>
+      <ul>
+        <li>Chơi cầu lông</li>
+        <li>Rèn luyện sức khỏe và tinh thần</li>
+        <li>Tham gia các hoạt động tập thể</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>🎯 Mục tiêu</h2>
+      <p>
+        Hiện tại, mục tiêu lớn nhất của mình là chuẩn bị tốt cho kỳ thi quan trọng sắp tới, 
+        đồng thời không ngừng hoàn thiện bản thân cả về kiến thức lẫn nhân cách.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 | Trang web cá nhân của <span>Vũ Mai Thy</span></p>
+  </footer>
+</body>
+</html>
